@@ -7,12 +7,15 @@
 <meta name="description" content="Online one-to-one English lessons for Cambridge Primary and Lower Secondary, IGCSE, GCSE, IELTS and Business English with Teacher Rashid. Free past papers and a free 30-minute trial lesson.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2246%22%20fill%3D%22none%22%20stroke%3D%22%23d5deec%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M51.5%2012C49%2021%2052.5%2028%2051%2036c2.5-3%203.8-6.5%204-10.5%206.5%207.5%209.5%2016%209.5%2026a14.5%2014.5%200%200%201-29%200c0-8%203-14.5%207.5-19.5-.3%204%20.8%207.3%203%209.5-1.5-10.5.5-20%205.5-29.5z%22%20fill%3D%22%23213a6b%22/%3E%3Cpath%20d%3D%22M50%2044c3.8%204.6%206.2%208%206.2%2011.6a6.2%206.2%200%200%201-12.4%200c0-3.6%202.4-7%206.2-11.6z%22%20fill%3D%22%23e2ae4a%22/%3E%3Crect%20x%3D%2233%22%20y%3D%2270.5%22%20width%3D%2234%22%20height%3D%223.6%22%20rx%3D%221.8%22%20fill%3D%22%23213a6b%22/%3E%3C/svg%3E">
 <meta name="theme-color" content="#0c1840">
+<link rel="canonical" href="https://noorenglish.vercel.app/">
+<meta property="og:url" content="https://noorenglish.vercel.app/">
+<meta property="og:site_name" content="Noor English Academy">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Noor English Academy | Online English lessons with Teacher Rashid">
 <meta property="og:description" content="One-to-one online English for Cambridge Primary, young learners, IGCSE, GCSE and IELTS. Free past papers and a free 30-minute trial lesson.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Lexend:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Serif+Display&family=Lexend:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: warm, bright, trustworthy, a teacher parents can trust
    IDEA: noor means light; sunshine gold on deep navy, with cheerful classroom colours
@@ -192,6 +195,14 @@ footer{background:var(--navy2);color:#b7c1dc;font-size:14px;padding:24px max(5vw
 footer a{color:#fff}
 .nowrap{white-space:nowrap}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ayah{background:#fff;border-bottom:1px solid var(--line)}
+.ayah .in{max-width:1120px;margin:0 auto;padding:26px 22px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;justify-content:center;text-align:center}
+.ayah .ar{font-family:"Amiri",serif;font-size:clamp(22px,3vw,30px);color:var(--navy);direction:rtl;line-height:1.7}
+.ayah .en{color:var(--muted);font-size:15px;max-width:560px}
+.ayah .en small{display:block;font-size:12.5px;margin-top:3px;opacity:.85}
+.ayah button{display:inline-flex;align-items:center;gap:9px;border:0;cursor:pointer;background:var(--navy);color:#fff;font:600 15px "Nunito Sans",sans-serif;padding:11px 20px;border-radius:999px;box-shadow:0 6px 16px rgba(19,35,91,.18)}
+.ayah button:hover{background:var(--navy2)}
+.ayah button .ic{width:26px;height:26px;border-radius:50%;background:var(--sun);color:var(--navy);display:grid;place-items:center;font-size:12px}
 </style>
 </head>
 <body>
@@ -262,6 +273,17 @@ footer a{color:#fff}
 <div class="strip" aria-label="Exam boards and curricula">
   <ul><li>Cambridge Primary</li><li>Starters · Movers · Flyers</li><li>Cambridge Lower Secondary</li><li>Cambridge IGCSE</li><li>Edexcel</li><li>AQA</li><li>OCR</li><li>WJEC / Eduqas</li><li>IELTS</li></ul>
 </div>
+
+<section class="ayah" aria-label="A verse about knowledge">
+  <div class="in">
+    <button type="button" id="ayahBtn" aria-pressed="false"><span class="ic" id="ayahIc">▶</span><span id="ayahTx">Listen · Surah Taha 20:114</span></button>
+    <div>
+      <div class="ar" lang="ar">وَقُل رَّبِّ زِدْنِي عِلْمًا</div>
+      <div class="en">“And say: My Lord, increase me in knowledge.” <small>Surah Taha 20:114 · recited by Shaykh Maher Al-Muaiqly</small></div>
+    </div>
+    <audio id="ayahAu" preload="none" src="https://everyayah.com/data/MaherAlMuaiqly128kbps/020114.mp3"></audio>
+  </div>
+</section>
 
 <section class="band" id="level-check" style="background:linear-gradient(160deg,#1d756f 0,#12524d 100%);color:#fff">
   <div class="wrap split" style="align-items:center">
@@ -583,6 +605,10 @@ footer a{color:#fff}
 <a class="fab" href="https://wa.me/447770043216?text=Assalamu%20alaikum%20Teacher%20Rashid%2C%20I%20would%20like%20to%20know%20more%20about%20English%20lessons%20at%20Noor%20English%20Academy." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#wa"/></svg><span>Chat with Teacher Rashid</span></a>
 <footer>© <span id="yr">2026</span> Noor English Academy · Online English lessons for students worldwide</footer>
 
+<script>{const a=document.getElementById('ayahAu'),b=document.getElementById('ayahBtn'),ic=document.getElementById('ayahIc'),tx=document.getElementById('ayahTx');
+if(a&&b){const set=p=>{ic.textContent=p?'❚❚':'▶';tx.textContent=p?'Pause recitation':'Listen · Surah Taha 20:114';b.setAttribute('aria-pressed',p)};
+b.addEventListener('click',()=>{if(a.paused){a.play().catch(()=>{tx.textContent='Audio unavailable right now'})}else a.pause()});
+a.addEventListener('play',()=>set(true));a.addEventListener('pause',()=>set(false));a.addEventListener('ended',()=>set(false));}}</script>
 <script>{const y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();}</script>
 </body>
 </html>
